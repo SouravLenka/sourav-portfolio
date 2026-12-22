@@ -55,7 +55,7 @@ function App() {
       onClick: () => setShowAllProjects(true)
     },
     { icon: <Github size={20} color='white' />, href: 'https://github.com/SouravLenka' },
-    { icon: <Linkedin size={20} color='white' />, href: 'https://www.linkedin.com/in/souravlenkaaa' },
+    { icon: <Linkedin size={20} color='white' />, href: 'https://www.linkedin.com/in/souravlenkaa' },
     {
       icon: <Mail size={20} color='white' />,
       href: '#contact',

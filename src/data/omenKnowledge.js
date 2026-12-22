@@ -11,7 +11,7 @@ export const SOURAV_PROFILE = {
   bio: "Sourav Lenka is an aspiring AI & Automation Engineer and Computer Science undergraduate specializing in LLMs, RAG Pipelines, Vector Databases (FAISS/ChromaDB), Agentic AI, and DevOps Cloud Infrastructure. He engineers self-sustaining AI solutions, Vision-Language document processing systems, system automation bots, and full-stack web applications.",
   email: "souravlenka.work@gmail.com",
   github: "https://github.com/SouravLenka",
-  linkedin: "https://www.linkedin.com/in/souravlenkaaa",
+  linkedin: "https://www.linkedin.com/in/souravlenkaa",
   resume: "/resume.pdf",
   location: "Bhubaneswar / India",
   education: "Bachelor of Technology in Computer Science & Engineering",
@@ -89,12 +89,12 @@ export const KNOWLEDGE_TOPICS = [
     title: "Get in Touch with Sourav",
     text: "You can reach Sourav Lenka directly via:\n\n" +
           "📧 **Email**: souravlenka.work@gmail.com\n" +
-          "💼 **LinkedIn**: [souravlenkaaa](https://www.linkedin.com/in/souravlenkaaa)\n" +
+          "💼 **LinkedIn**: [souravlenkaa](https://www.linkedin.com/in/souravlenkaa)\n" +
           "💻 **GitHub**: [SouravLenka](https://github.com/SouravLenka)\n\n" +
           "He is open for AI engineering opportunities, collaborations, and contract work!",
     actions: [
       { label: "Send Message Now", actionType: "scroll", target: "contact" },
-      { label: "Open LinkedIn", actionType: "link", target: "https://www.linkedin.com/in/souravlenkaaa" }
+      { label: "Open LinkedIn", actionType: "link", target: "https://www.linkedin.com/in/souravlenkaa" }
     ]
   },
   {
