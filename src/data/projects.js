@@ -1,5 +1,35 @@
 export const projects = [
   {
+    title: "BugScout",
+    shortDescription:
+      "Local-first autonomous testing agent that explores web applications, detects bugs, and generates evidence-backed reports.",
+    longDescription:
+      "BugScout is a Python-based autonomous software testing agent that analyzes a local web project, launches it after explicit approval, and explores the application using Playwright Chromium. It detects common functional, accessibility, and responsive layout issues, captures supporting evidence, and generates structured reports. Local Ollama integration is optional, while deterministic safety policies remain in control of browser actions.",
+    features: [
+      "Local project analysis and startup command detection",
+      "Explicit approval before launching the application",
+      "Bounded same-origin browser exploration with Playwright",
+      "Accessibility, responsive layout, console, and request checks",
+      "Evidence capture with screenshots and exploration logs",
+      "JSON, Markdown, and HTML bug reports",
+      "Optional local Ollama support for planning and explanations",
+      "Safety controls that block consequential actions",
+    ],
+    tech: [
+      "Python",
+      "Playwright",
+      "Chromium",
+      "Ollama",
+      "Qwen 2.5 3B",
+      "Pytest",
+      "Ruff",
+    ],
+    image:
+      "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=2070&auto=format&fit=crop",
+    github: "https://github.com/SouravLenka/BugScout",
+    iconName: "Bot",
+  },
+  {
     title: "Astral Rift",
     shortDescription:
       "Local co-op roguelite space shooter built with Godot 4 & C#/.NET featuring event-driven architecture & shader visuals.",
